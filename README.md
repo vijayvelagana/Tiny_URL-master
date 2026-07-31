@@ -1,2 +1,2 @@
-# Tiny_URL
+# TINY-URL
 it is url shortener application
